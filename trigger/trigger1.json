@@ -3,18 +3,7 @@
 	"properties": {
 		"annotations": [],
 		"runtimeState": "Started",
-		"pipelines": [
-			{
-				"pipelineReference": {
-					"referenceName": "PL_SOURCE_TO_SILVER_MAIN",
-					"type": "PipelineReference"
-				},
-				"parameters": {
-					"source_system": "neon_postgres",
-					"adf_run_id": "a4"
-				}
-			}
-		],
+		"pipelines": [],
 		"type": "ScheduleTrigger",
 		"typeProperties": {
 			"recurrence": {
