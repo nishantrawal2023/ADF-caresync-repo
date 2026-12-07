@@ -1,0 +1,28 @@
+{
+	"name": "trigger1",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PL_SOURCE_TO_SILVER_MAIN",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"source_system": "neon_postgres",
+					"adf_run_id": "a4"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 15,
+				"startTime": "2026-12-07T14:16:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
