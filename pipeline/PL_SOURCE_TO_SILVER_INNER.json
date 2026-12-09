@@ -379,10 +379,12 @@
 		},
 		"variables": {
 			"start_time": {
-				"type": "String"
+				"type": "String",
+				"defaultValue": "neon_postgres"
 			},
 			"watermark_value ": {
-				"type": "String"
+				"type": "String",
+				"defaultValue": "a4"
 			}
 		},
 		"annotations": []
